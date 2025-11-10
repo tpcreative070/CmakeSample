@@ -1,0 +1,15 @@
+{
+  "originHash" : "e0052b876926844c8a7b9c5a3ffd77d3bd9da1fe14022a2f9b69cde58ca1b81b",
+  "pins" : [
+    {
+      "identity" : "cmake_swiftpm_c_plus_plus",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/tpcreative070/cmake_swiftpm_c_plus_plus.git",
+      "state" : {
+        "branch" : "main",
+        "revision" : "c864b521ed16c291f2e30eb8281034d747459398"
+      }
+    }
+  ],
+  "version" : 3
+}
